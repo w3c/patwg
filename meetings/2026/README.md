@@ -21,4 +21,4 @@ Meetings and Dates:
 | [September](https://github.com/w3c/patwg/tree/main/meetings/2026/09-telecons) | 15 | A |
 | [October](https://github.com/w3c/patwg/tree/main/meetings/2026/10-tpac) | 30 | TPAC |
 | [November](https://github.com/w3c/patwg/tree/main/meetings/2026/11-telecons) | 17 | C |
-| December | 15 | A |
+| [December](https://github.com/w3c/patwg/tree/main/meetings/2026/12-telecons) | 15 | A |

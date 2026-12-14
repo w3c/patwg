@@ -1,0 +1,1 @@
+Placeholder for final minutes that will be developed based on the live notes, which can be found [here](https://docs.google.com/document/d/1hw7UTHxXYTXs9rPQwaOD22GIrv35KiRHXlNoWDr5v7E/edit?usp=sharing).
